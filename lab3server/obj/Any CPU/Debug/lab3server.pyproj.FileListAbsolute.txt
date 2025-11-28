@@ -1,0 +1,2 @@
+C:\Users\PC\source\repos\lab3server\lab3server\obj\Any CPU\Debug\lab3server.pyproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\lab3server\lab3server\obj\Any CPU\Debug\lab3server.pyproj.CoreCompileInputs.cache
