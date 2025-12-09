@@ -25,40 +25,47 @@ def get_Report(request):
 
 
 
-@api_view(['GET'])
-def get_Student(request):
-    return Response(StudentSerializer(uow.student.get_all(),many = True).data)
-@api_view(['GET'])
-def get_Student_by_id(request,id):
-    return Response(StudentSerializer(uow.student.get_by_id(id)).data)
-@api_view(['POST'])#insert
-def insert_Student(request):
-    serializer = StudentSerializer(data=request.data)
-    if serializer.is_valid():
-        data = serializer.validated_data
-        name = data.get("name")
-        surname = data.get("surname")
-        class_id = data.get("class_id")#students.class_id expects object not int
-        phone = data.get("phone")
-        email = data.get("email")
-        res = uow.student.add(name, surname, class_id, phone, email)
-        return Response(True,status = 201)
+@api_view(['GET','POST'])
+def get_insert_Student(request):
+    if request.method == 'GET':
+        return Response(StudentSerializer(uow.student.get_all(),many = True).data)
     else:
-        return Response(serializer.errors,status = 400)
+        serializer = StudentSerializer(data=request.data)
+        if serializer.is_valid():
+            data = serializer.validated_data
+            name = data.get("name")
+            surname = data.get("surname")
+            class_id = data.get("class_id")#students.class_id expects object not int
+            phone = data.get("phone")
+            email = data.get("email")
+            res = uow.student.add(name, surname, class_id, phone, email)
+            return Response(True,status = 201)
+        else:
+            return Response(serializer.errors,status = 400)
 
-@api_view(['PUT'])#update
-def update_Student(request,id):
-    serializer = StudentSerializer(data=request.data)
-    if serializer.is_valid():
-        data = serializer.validated_data
 
-        result = uow.student.update_by_id(id,data)
-        return Response(result,status = 200)
+
+@api_view(['GET','DELETE','PUT'])
+def get_delete_update_Student_by_id(request,id):
+    if request.method == 'GET':
+        return Response(StudentSerializer(uow.student.get_by_id(id)).data)
+    elif request.method == 'DELETE':
+        return Response(uow.student.delete_by_id(id))
     else:
-        return Response(serializer.errors,status = 400)
-@api_view(['DELETE'])
-def delete_Student(request,id):
-    return Response(uow.student.delete_by_id(id))
+        serializer = StudentSerializer(data=request.data)
+        if serializer.is_valid():
+            data = serializer.validated_data
+            result = uow.student.update_by_id(id,data)
+            return Response(result,status = 200)
+        else:
+            return Response(serializer.errors,status = 400)
+
+
+
+
+#@api_view(['DELETE'])
+#def delete_Student(request,id):
+#    return Response(uow.student.delete_by_id(id))
 
 
 
@@ -237,15 +244,8 @@ def get_Teacher_by_id(request, id):
 def insert_Teacher(request):
     serializer = TeacherSerializer(data=request.data)
     if serializer.is_valid():
-        data = serializer.validated_data
-        res = uow.teacher.add(
-            data.get("first_name"),
-            data.get("last_name"),
-            data.get("class_id"),
-            data.get("phone"),
-            data.get("email"),
-            data.get("own_room_id")
-        )
+        datan = serializer.validated_data
+        res = uow.teacher.add(**datan)
         return Response(res, status=201)
     return Response(serializer.errors, status=400)
 

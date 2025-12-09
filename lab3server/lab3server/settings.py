@@ -32,6 +32,7 @@ ALLOWED_HOSTS = []
 INSTALLED_APPS = [
     'main',
     'app',
+    'main_ui',
     'rest_framework', 
     # Add your apps here to enable them
     'django.contrib.admin',

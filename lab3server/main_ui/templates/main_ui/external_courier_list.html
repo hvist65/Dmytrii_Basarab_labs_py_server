@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Couriers</title>
+</head>
+<body>
+    <h1>Couriers</h1>
+
+    <ul>
+        {% for c in couriers %}
+        <li>
+            {{ c.name }} {{ c.vehicle }}
+            <form action="{% url 'external_courier_delete' c.id %}" method="post">
+                {% csrf_token %}
+                <button type="submit" style="color: red;">Delete </button>
+            </form>
+
+        </li>
+        {% empty %}
+        <li>No couriers found.</li>
+        {% endfor %}
+    </ul>
+   
+
+
+</body>
+</html>

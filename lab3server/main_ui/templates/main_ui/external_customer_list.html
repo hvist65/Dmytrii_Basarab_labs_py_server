@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customers</title> 
+</head>
+<body>
+    <h1>Customers</h1>
+
+    <ul>
+        {% for c in customers %}
+        <li>
+            {{ c.full_name }} {{c.phone}}
+            <form action="{% url 'external_customer_delete' c.id %}" method="post">
+                {% csrf_token %}
+                <button type="submit" style="color: red;">Delete </button>
+            </form>
+        </li>
+        {% empty %}
+        <li>No customers found.</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

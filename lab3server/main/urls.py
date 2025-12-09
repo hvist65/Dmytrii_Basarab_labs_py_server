@@ -5,11 +5,11 @@ from .views import *
 urlpatterns = [
     path('getcount',get_Report,name = 'get_count'),
 
-    path('students/get',get_Student,name = 'get_student'),
-    path('students/get/<int:id>',get_Student_by_id,name='get_student_by_id'),
-    path('students/insert',insert_Student,name = 'insert_student'),
-    path('students/update/<int:id>',update_Student,name = 'update_student'),
-    path('students/delete/<int:id>',delete_Student,name = 'delete_student'),
+    path('students/get',get_insert_Student,name = 'get_student'),
+    path('students/get/<int:id>',get_delete_update_Student_by_id,name='get_delete_update_student_by_id'),
+    #path('students/insert',insert_Student,name = 'insert_student'),
+    #path('students/update/<int:id>',update_Student,name = 'update_student'),
+    #path('students/delete/<int:id>',delete_Student,name = 'delete_student'),
 
     path('class/get',get_Class,name = 'get_class'),
     path('class/get/<int:id>',get_Class_by_id,name='get_class_by_id'),
