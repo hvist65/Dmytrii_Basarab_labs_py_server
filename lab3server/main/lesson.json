@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Mathematics I",
+    "credits": 5,
+    "term": 1
+  },
+  {
+    "id": 2,
+    "name": "Discrete Structures",
+    "credits": 4,
+    "term": 1
+  },
+  {
+    "id": 3,
+    "name": "Programming Basics",
+    "credits": 6,
+    "term": 1
+  },
+  {
+    "id": 4,
+    "name": "Linear Algebra",
+    "credits": 5,
+    "term": 2
+  },
+  {
+    "id": 5,
+    "name": "Operating Systems",
+    "credits": 5,
+    "term": 2
+  },
+  {
+    "id": 6,
+    "name": "Computer Architecture",
+    "credits": 4,
+    "term": 2
+  },
+  {
+    "id": 7,
+    "name": "Algorithms and Data Structures",
+    "credits": 6,
+    "term": 3
+  },
+  {
+    "id": 8,
+    "name": "Databases",
+    "credits": 5,
+    "term": 3
+  },
+  {
+    "id": 9,
+    "name": "Web Technologies",
+    "credits": 4,
+    "term": 3
+  },
+  {
+    "id": 10,
+    "name": "Software Engineering",
+    "credits": 5,
+    "term": 4
+  }
+]

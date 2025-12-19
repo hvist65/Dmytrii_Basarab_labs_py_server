@@ -47,6 +47,8 @@
     <Compile Include="app\__init__.py" />
     <Compile Include="main\admin.py" />
     <Compile Include="main\apps.py" />
+    <Compile Include="main\dash.py" />
+    <Compile Include="main\forms.py" />
     <Compile Include="main\migrations\__init__.py" />
     <Compile Include="main\models.py" />
     <Compile Include="main\repositories.py" />
@@ -54,6 +56,7 @@
     <Compile Include="main\serializer.py" />
     <Compile Include="main\testrepo.py" />
     <Compile Include="main\tests.py" />
+    <Compile Include="main\trypandas.py" />
     <Compile Include="main\urls.py" />
     <Compile Include="main\views.py" />
     <Compile Include="main\__init__.py" />
@@ -72,6 +75,15 @@
     <Compile Include="lab3server\settings.py" />
     <Compile Include="lab3server\urls.py" />
     <Compile Include="lab3server\wsgi.py" />
+    <Compile Include="v1\admin.py" />
+    <Compile Include="v1\apps.py" />
+    <Compile Include="v1\dash_apps\first_dash.py" />
+    <Compile Include="v1\dash_apps\__init__.py" />
+    <Compile Include="v1\migrations\__init__.py" />
+    <Compile Include="v1\models.py" />
+    <Compile Include="v1\tests.py" />
+    <Compile Include="v1\views.py" />
+    <Compile Include="v1\__init__.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="app\" />
@@ -101,6 +113,11 @@
     <Folder Include="main_ui\migrations\" />
     <Folder Include="main_ui\templates\" />
     <Folder Include="main_ui\templates\main_ui\" />
+    <Folder Include="v1\" />
+    <Folder Include="v1\migrations\" />
+    <Folder Include="v1\dash_apps\" />
+    <Folder Include="v1\templates\" />
+    <Folder Include="v1\templates\v1\" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="app\main\migrations\__pycache__\__init__.cpython-39.pyc" />
@@ -117,6 +134,11 @@
     <Content Include="app\static\app\fonts\glyphicons-halflings-regular.woff" />
     <Content Include="app\static\app\scripts\bootstrap.js" />
     <Content Include="app\static\app\scripts\bootstrap.min.js" />
+    <Content Include="main\templates\main\bokeh_dash.html" />
+    <Content Include="main\templates\main\four_six.html" />
+    <Content Include="main\templates\main\first.html" />
+    <Content Include="main\templates\main\second.html" />
+    <Content Include="v1\templates\v1\index.html" />
     <None Include="app\static\app\scripts\jquery-1.10.2.intellisense.js" />
     <Content Include="app\static\app\scripts\jquery-1.10.2.js" />
     <Content Include="app\static\app\scripts\jquery-1.10.2.min.js" />
@@ -144,7 +166,11 @@
     <Content Include="app\__pycache__\views.cpython-39.pyc" />
     <Content Include="app\__pycache__\__init__.cpython-313.pyc" />
     <Content Include="app\__pycache__\__init__.cpython-39.pyc" />
+    <Content Include="main\classes.json" />
+    <Content Include="main\lesson.json" />
+    <Content Include="main\students.json" />
     <Content Include="main\templates\main\index.html" />
+    <Content Include="main\templates\main\third.html" />
     <Content Include="main_ui\templates\main_ui\external_courier_list.html" />
     <Content Include="main_ui\templates\main_ui\external_customer_list.html" />
     <Content Include="main_ui\templates\main_ui\student_delete.html" />

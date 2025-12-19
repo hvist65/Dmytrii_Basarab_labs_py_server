@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Dmytro",
+    "surname": "Shevchenko",
+    "class_id": 1,
+    "phone": "+380631112233",
+    "email": "dmytro.shevchenko@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Olena",
+    "surname": "Kovalenko",
+    "class_id": 1,
+    "phone": "+380631112234",
+    "email": "olena.kovalenko@example.com"
+  },
+  {
+    "id": 3,
+    "name": "Ivan",
+    "surname": "Petrenko",
+    "class_id": 1,
+    "phone": "+380631112235",
+    "email": "ivan.petrenko@example.com"
+  },
+  {
+    "id": 4,
+    "name": "Kateryna",
+    "surname": "Bondarenko",
+    "class_id": 1,
+    "phone": "+380631112236",
+    "email": "kateryna.bondarenko@example.com"
+  },
+  {
+    "id": 5,
+    "name": "Mykola",
+    "surname": "Tkachenko",
+    "class_id": 1,
+    "phone": "+380631112237",
+    "email": "mykola.tkachenko@example.com"
+  },
+  {
+    "id": 6,
+    "name": "Sofiia",
+    "surname": "Melnyk",
+    "class_id": 2,
+    "phone": "+380631112238",
+    "email": "sofia.melnyk@example.com"
+  },
+  {
+    "id": 7,
+    "name": "Andrii",
+    "surname": "Khmara",
+    "class_id": 2,
+    "phone": "+380631112239",
+    "email": "andrii.khmara@example.com"
+  },
+  {
+    "id": 8,
+    "name": "Viktoriia",
+    "surname": "Hrytsenko",
+    "class_id": 2,
+    "phone": "+380631112240",
+    "email": "viktoriia.hrytsenko@example.com"
+  },
+  {
+    "id": 9,
+    "name": "Pavlo",
+    "surname": "Dovzhenko",
+    "class_id": 2,
+    "phone": "+380631112241",
+    "email": "pavlo.dovzhenko@example.com"
+  },
+  {
+    "id": 10,
+    "name": "Nadiia",
+    "surname": "Zinchenko",
+    "class_id": 2,
+    "phone": "+380631112242",
+    "email": "nadiia.zinchenko@example.com"
+  },
+  {
+    "id": 11,
+    "name": "Oleh",
+    "surname": "Savchenko",
+    "class_id": 3,
+    "phone": "+380631112243",
+    "email": "oleh.savchenko@example.com"
+  },
+  {
+    "id": 12,
+    "name": "Iryna",
+    "surname": "Moroz",
+    "class_id": 3,
+    "phone": "+380631112244",
+    "email": "iryna.moroz@example.com"
+  },
+  {
+    "id": 13,
+    "name": "Taras",
+    "surname": "Kravchenko",
+    "class_id": 3,
+    "phone": "+380631112245",
+    "email": "taras.kravchenko@example.com"
+  },
+  {
+    "id": 14,
+    "name": "Yulia",
+    "surname": "Tkachenko",
+    "class_id": 3,
+    "phone": "+380631112246",
+    "email": "yulia.tkachenko@example.com"
+  },
+  {
+    "id": 15,
+    "name": "Bohdan",
+    "surname": "Hryhorenko",
+    "class_id": 3,
+    "phone": "+380631112247",
+    "email": "bohdan.hryhorenko@example.com"
+  },
+  {
+    "id": 16,
+    "name": "Larysa",
+    "surname": "Chernenko",
+    "class_id": 3,
+    "phone": "+380631112248",
+    "email": "larysa.chernenko@example.com"
+  },
+  {
+    "id": 17,
+    "name": "Vladyslav",
+    "surname": "Shulha",
+    "class_id": 4,
+    "phone": "+380631112249",
+    "email": "vladyslav.shulha@example.com"
+  },
+  {
+    "id": 18,
+    "name": "Oksana",
+    "surname": "Honchar",
+    "class_id": 4,
+    "phone": "+380631112250",
+    "email": "oksana.honchar@example.com"
+  },
+  {
+    "id": 19,
+    "name": "Yevhen",
+    "surname": "Kolesnyk",
+    "class_id": 4,
+    "phone": "+380631112251",
+    "email": "yevhen.kolesnyk@example.com"
+  },
+  {
+    "id": 20,
+    "name": "Svitlana",
+    "surname": "Panchenko",
+    "class_id": 4,
+    "phone": "+380631112252",
+    "email": "svitlana.panchenko@example.com"
+  },
+  {
+    "id": 21,
+    "name": "Diana",
+    "surname": "Osadcha",
+    "class_id": 5,
+    "phone": "+380631112253",
+    "email": "diana.osadcha@example.com"
+  },
+  {
+    "id": 22,
+    "name": "Roman",
+    "surname": "Yaremchuk",
+    "class_id": 5,
+    "phone": "+380631112254",
+    "email": "roman.yaremchuk@example.com"
+  },
+  {
+    "id": 23,
+    "name": "Alina",
+    "surname": "Lysenko",
+    "class_id": 5,
+    "phone": "+380631112255",
+    "email": "alina.lysenko@example.com"
+  },
+  {
+    "id": 24,
+    "name": "Kyrylo",
+    "surname": "Marchenko",
+    "class_id": 5,
+    "phone": "+380631112256",
+    "email": "kyrylo.marchenko@example.com"
+  },
+  {
+    "id": 25,
+    "name": "Oleh",
+    "surname": "Fedorov",
+    "class_id": 5,
+    "phone": "+380631112257",
+    "email": "oleh.fedorov@example.com"
+  },
+  {
+    "id": 26,
+    "name": "Anastasiia",
+    "surname": "Kucherenko",
+    "class_id": 6,
+    "phone": "+380631112258",
+    "email": "anastasiia.kucherenko@example.com"
+  },
+  {
+    "id": 27,
+    "name": "Stepan",
+    "surname": "Boiko",
+    "class_id": 6,
+    "phone": "+380631112259",
+    "email": "stepan.boiko@example.com"
+  },
+  {
+    "id": 28,
+    "name": "Lina",
+    "surname": "Voronina",
+    "class_id": 6,
+    "phone": "+380631112260",
+    "email": "lina.voronina@example.com"
+  },
+  {
+    "id": 29,
+    "name": "Yaroslav",
+    "surname": "Kovalchuk",
+    "class_id": 6,
+    "phone": "+380631112261",
+    "email": "yaroslav.kovalchuk@example.com"
+  },
+  {
+    "id": 30,
+    "name": "Marina",
+    "surname": "Khmelyuk",
+    "class_id": 6,
+    "phone": "+380631112262",
+    "email": "marina.khmelyuk@example.com"
+  },
+  {
+    "id": 31,
+    "name": "Orest",
+    "surname": "Savchuk",
+    "class_id": 7,
+    "phone": "+380631112263",
+    "email": "orest.savchuk@example.com"
+  },
+  {
+    "id": 32,
+    "name": "Ivanna",
+    "surname": "Bilenko",
+    "class_id": 7,
+    "phone": "+380631112264",
+    "email": "ivanna.bilenko@example.com"
+  },
+  {
+    "id": 33,
+    "name": "Borys",
+    "surname": "Danylchenko",
+    "class_id": 7,
+    "phone": "+380631112265",
+    "email": "borys.danylchenko@example.com"
+  },
+  {
+    "id": 34,
+    "name": "Kristina",
+    "surname": "Shvets",
+    "class_id": 7,
+    "phone": "+380631112266",
+    "email": "kristina.shvets@example.com"
+  },
+  {
+    "id": 35,
+    "name": "Mykhailo",
+    "surname": "Hnatiuk",
+    "class_id": 7,
+    "phone": "+380631112267",
+    "email": "mykhailo.hnatiuk@example.com"
+  },
+  {
+    "id": 36,
+    "name": "Vira",
+    "surname": "Chernysh",
+    "class_id": 8,
+    "phone": "+380631112268",
+    "email": "vira.chernysh@example.com"
+  },
+  {
+    "id": 37,
+    "name": "Daryna",
+    "surname": "Melnychuk",
+    "class_id": 8,
+    "phone": "+380631112269",
+    "email": "daryna.melnychuk@example.com"
+  },
+  {
+    "id": 38,
+    "name": "Vadym",
+    "surname": "Shevchuk",
+    "class_id": 8,
+    "phone": "+380631112270",
+    "email": "vadym.shevchuk@example.com"
+  },
+  {
+    "id": 39,
+    "name": "Oleksandr",
+    "surname": "Dudko",
+    "class_id": 9,
+    "phone": "+380631112271",
+    "email": "oleksandr.dudko@example.com"
+  },
+  {
+    "id": 40,
+    "name": "Natalia",
+    "surname": "Vovk",
+    "class_id": 9,
+    "phone": "+380631112272",
+    "email": "natalia.vovk@example.com"
+  },
+  {
+    "id": 41,
+    "name": "Denys",
+    "surname": "Kryvonis",
+    "class_id": 9,
+    "phone": "+380631112273",
+    "email": "denys.kryvonis@example.com"
+  },
+  {
+    "id": 42,
+    "name": "Tetyana",
+    "surname": "Petrova",
+    "class_id": 9,
+    "phone": "+380631112274",
+    "email": "tetyana.petrova@example.com"
+  },
+  {
+    "id": 43,
+    "name": "Volodymyr",
+    "surname": "Lytvyn",
+    "class_id": 10,
+    "phone": "+380631112275",
+    "email": "volodymyr.lytvyn@example.com"
+  },
+  {
+    "id": 44,
+    "name": "Sergiy",
+    "surname": "Horbach",
+    "class_id": 10,
+    "phone": "+380631112276",
+    "email": "sergiy.horbach@example.com"
+  },
+  {
+    "id": 45,
+    "name": "Iryna",
+    "surname": "Poliakova",
+    "class_id": 10,
+    "phone": "+380631112277",
+    "email": "iryna.poliakova@example.com"
+  },
+  {
+    "id": 46,
+    "name": "Oleksii",
+    "surname": "Ryabchenko",
+    "class_id": 10,
+    "phone": "+380631112278",
+    "email": "oleksii.ryabchenko@example.com"
+  },
+  {
+    "id": 47,
+    "name": "Anya",
+    "surname": "Savka",
+    "class_id": 10,
+    "phone": "+380631112279",
+    "email": "anya.savka@example.com"
+  },
+  {
+    "id": 48,
+    "name": "Yurii",
+    "surname": "Frolov",
+    "class_id": 5,
+    "phone": "+380631112280",
+    "email": "yurii.frolov@example.com"
+  },
+  {
+    "id": 49,
+    "name": "Olha",
+    "surname": "Borisova",
+    "class_id": 6,
+    "phone": "+380631112281",
+    "email": "olha.borisova@example.com"
+  },
+  {
+    "id": 50,
+    "name": "Petro",
+    "surname": "Kalinichenko",
+    "class_id": 7,
+    "phone": "+380631112282",
+    "email": "petro.kalinichenko@example.com"
+  }
+]

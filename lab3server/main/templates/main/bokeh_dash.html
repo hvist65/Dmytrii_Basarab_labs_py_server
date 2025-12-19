@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bokeh</title>
+    
+</head>
+<body>
+
+    <h1>Bokeh</h1>
+
+    {% block content %}
+
+
+    {{ resources | safe }}
+    
+    {{ script | safe }}
+
+<div class="charts-container">
+    <div class="chart-box">{{ divs.0 | safe }}</div>
+    <div class="chart-box">{{ divs.1 | safe }}</div>
+    <div class="chart-box">{{ divs.2 | safe }}</div>
+    <div class="chart-box">{{ divs.3 | safe }}</div>
+    <div class="chart-box">{{ divs.4 | safe }}</div>
+    <div class="chart-box">{{ divs.5 | safe }}</div>
+
+</div>
+
+
+    {% endblock content %}
+
+
+
+</body>
+</html>

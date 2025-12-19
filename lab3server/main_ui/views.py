@@ -4,7 +4,7 @@ from main_ui import NetworkHelper
 from .forms import StudentForm
 from .NetworkHelper import NetworkHelper
 
-api = NetworkHelper(base_url="http://127.0.0.1:8001/", username = "admin", password = "12345")
+#api = NetworkHelper(base_url="http://127.0.0.1:8001/", username = "admin", password = "12345")
 
 def student_list(request):
     students = Student.objects.all()
@@ -53,7 +53,7 @@ def student_delete(request,id):
     except Student.DoesNotExist:
         return redirect("student_list")
 
-
+"""
 def external_courier_list(request):
     status, data = api.get("couriers")
     return render(request, "main_ui/external_courier_list.html", {"couriers": data})
@@ -71,3 +71,4 @@ def external_customer_delete(request, id):
     if request.method == "POST":
         api.delete("customers", id)
         return redirect("external_customer_list")
+"""

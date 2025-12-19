@@ -16,6 +16,6 @@ class NetworkHelper:
             response = requests.delete(url,auth = self.auth)
             return response.status_code
 
-api = NetworkHelper(base_url="http://127.0.0.1:8001/", username = "admin", password = "12345")
+#api = NetworkHelper(base_url="http://127.0.0.1:8001/", username = "admin", password = "12345")
 
-print(api.delete("couriers",1))
+#print(api.delete("couriers",1))

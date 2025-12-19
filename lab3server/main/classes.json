@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "1-A",
+    "number_of_students": 5,
+    "average_mark": 85
+  },
+  {
+    "id": 2,
+    "name": "1-B",
+    "number_of_students": 5,
+    "average_mark": 78
+  },
+  {
+    "id": 3,
+    "name": "2-A",
+    "number_of_students": 6,
+    "average_mark": 82
+  },
+  {
+    "id": 4,
+    "name": "2-B",
+    "number_of_students": 5,
+    "average_mark": 80
+  },
+  {
+    "id": 5,
+    "name": "3-A",
+    "number_of_students": 6,
+    "average_mark": 88
+  },
+  {
+    "id": 6,
+    "name": "3-B",
+    "number_of_students": 5,
+    "average_mark": 75
+  },
+  {
+    "id": 7,
+    "name": "4-A",
+    "number_of_students": 5,
+    "average_mark": 90
+  },
+  {
+    "id": 8,
+    "name": "4-B",
+    "number_of_students": 4,
+    "average_mark": 77
+  },
+  {
+    "id": 9,
+    "name": "5-A",
+    "number_of_students": 4,
+    "average_mark": 83
+  },
+  {
+    "id": 10,
+    "name": "5-B",
+    "number_of_students": 5,
+    "average_mark": 81
+  }
+]

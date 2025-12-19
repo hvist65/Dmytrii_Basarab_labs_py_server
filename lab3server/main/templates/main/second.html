@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>second</title>
+
+</head>
+<body>
+
+    <h1>Second</h1>
+
+    {% block content %}
+
+    {{chart|safe}}
+
+    {% endblock content %}
+<form action="{% url 'second' %}" method="get">
+    {{ form.as_p }}
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

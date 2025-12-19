@@ -5,8 +5,8 @@ from .views import *
 urlpatterns = [
     path('getcount',get_Report,name = 'get_count'),
 
-    path('students/get',get_insert_Student,name = 'get_student'),
-    path('students/get/<int:id>',get_delete_update_Student_by_id,name='get_delete_update_student_by_id'),
+    path('students',get_insert_Student,name = 'get_student'),
+    path('students/<int:id>',get_delete_update_Student_by_id,name='get_delete_update_student_by_id'),
     #path('students/insert',insert_Student,name = 'insert_student'),
     #path('students/update/<int:id>',update_Student,name = 'update_student'),
     #path('students/delete/<int:id>',delete_Student,name = 'delete_student'),
@@ -46,4 +46,12 @@ urlpatterns = [
     path('shedule/insert', insert_Shedule, name='insert_shedule'),
     path('shedule/update/<int:id>', update_Shedule, name='update_shedule'),
     path('shedule/delete/<int:id>', delete_Shedule, name='delete_shedule'),
+
+    path('first',first_q,name = "first"),
+    path('second',second_q,name = "second"),
+    path('third',third_q,name = "third"),
+    path('fourth',fourth_sixth_q,name="fourtosix"),
+
+    path('bokeh',bokeh,name='bokeh'),
+
     ]
