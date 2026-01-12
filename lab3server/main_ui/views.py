@@ -7,12 +7,11 @@ from .NetworkHelper import NetworkHelper
 #api = NetworkHelper(base_url="http://127.0.0.1:8001/", username = "admin", password = "12345")
 
 def student_list(request):
-    students = Student.objects.all()
+    students = Student.objects.all().select_related('class_id')
     return render(request, "main_ui/student_list.html", {"students": students})
 
 def student_detail(request,id):
-    student = Student.objects.get(pk = id)
-    student.save()
+    student = Student.objects.select_related('class_id').get(pk = id)
     return render(request,"main_ui/student_detail.html",{"student": student})
 
 def student_add(request):

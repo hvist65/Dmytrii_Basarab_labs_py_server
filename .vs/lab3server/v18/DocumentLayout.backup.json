@@ -7,20 +7,24 @@
       "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\four_six.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\four_six.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\templates\\main_ui\\student_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main_ui\\templates\\main_ui\\student_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main_ui\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\repositories.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\repositories.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\urls.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\urls.py||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\second.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\second.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\third.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -31,16 +35,52 @@
       "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\bokeh_dash.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\lab3server\\settings.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\lab3server\\settings.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main_ui\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\plotly.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\plotly.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\main.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\main.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\trypandas.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\trypandas.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\second.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\second.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\thread.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\templates\\main\\thread.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\tests.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\tests.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\templates\\main_ui\\student_detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main_ui\\templates\\main_ui\\student_detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\urls.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main_ui\\urls.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\serializer.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\serializer.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\trypandas.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\main\\trypandas.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\lab3server\\settings.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AAEF7A31-DA39-447B-AE3D-C469C3A8F7DA}|lab3server\\lab3server.pyproj|solutionrelative:lab3server\\lab3server\\settings.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,7 +90,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,31 +98,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "second.html",
-              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\second.html",
-              "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\second.html",
-              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\second.html",
-              "RelativeToolTip": "lab3server\\main\\templates\\main\\second.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "student_list.html",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\templates\\main_ui\\student_list.html",
+              "RelativeDocumentMoniker": "lab3server\\main_ui\\templates\\main_ui\\student_list.html",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\templates\\main_ui\\student_list.html",
+              "RelativeToolTip": "lab3server\\main_ui\\templates\\main_ui\\student_list.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-12-18T21:11:44.611Z"
+              "WhenOpened": "2026-01-04T09:57:20.02Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
+              "Title": "forms.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\forms.py",
+              "RelativeDocumentMoniker": "lab3server\\main_ui\\forms.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\forms.py",
+              "RelativeToolTip": "lab3server\\main_ui\\forms.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-19T08:17:01.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "models.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\models.py",
+              "RelativeDocumentMoniker": "lab3server\\main\\models.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\models.py",
+              "RelativeToolTip": "lab3server\\main\\models.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAkAAAAwAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-25T09:48:24.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "third.html",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\third.html",
               "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\third.html",
               "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\third.html",
               "RelativeToolTip": "lab3server\\main\\templates\\main\\third.html",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2025-12-18T21:11:10.701Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
+              "Title": "urls.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\urls.py",
+              "RelativeDocumentMoniker": "lab3server\\main\\urls.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\urls.py",
+              "RelativeToolTip": "lab3server\\main\\urls.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-11-24T17:39:45.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "bokeh_dash.html",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\bokeh_dash.html",
               "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\bokeh_dash.html",
@@ -100,26 +176,50 @@
               "RelativeDocumentMoniker": "lab3server\\main\\views.py",
               "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\views.py",
               "RelativeToolTip": "lab3server\\main\\views.py",
-              "ViewState": "AgIAAKABAAAAAAAAAAAAAKoBAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAGgCAAAAAAAAAAAAAHsCAAAaAAAAAAAAAA==",
               "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
               "WhenOpened": "2025-12-17T08:36:12.848Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "urls.py",
-              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\urls.py",
-              "RelativeDocumentMoniker": "lab3server\\main\\urls.py",
-              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\urls.py",
-              "RelativeToolTip": "lab3server\\main\\urls.py",
-              "ViewState": "AgIAACkAAAAAAAAAAAAAADYAAAAlAAAAAAAAAA==",
-              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
-              "WhenOpened": "2025-11-24T17:39:45.094Z"
+              "DocumentIndex": 9,
+              "Title": "plotly.html",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\plotly.html",
+              "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\plotly.html",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\plotly.html",
+              "RelativeToolTip": "lab3server\\main\\templates\\main\\plotly.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-17T15:16:56.884Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 3,
+              "Title": "repositories.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\repositories.py",
+              "RelativeDocumentMoniker": "lab3server\\main\\repositories.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\repositories.py",
+              "RelativeToolTip": "lab3server\\main\\repositories.py",
+              "ViewState": "AgIAAGABAAAAAAAAAAAAAHAAAAAXAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-25T10:15:30.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\views.py",
+              "RelativeDocumentMoniker": "lab3server\\main_ui\\views.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\views.py",
+              "RelativeToolTip": "lab3server\\main_ui\\views.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-19T08:28:07.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "trypandas.py",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\trypandas.py",
               "RelativeDocumentMoniker": "lab3server\\main\\trypandas.py",
@@ -131,19 +231,79 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "four_six.html",
-              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\four_six.html",
-              "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\four_six.html",
-              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\four_six.html",
-              "RelativeToolTip": "lab3server\\main\\templates\\main\\four_six.html",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "main.html",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\main.html",
+              "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\main.html",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\main.html",
+              "RelativeToolTip": "lab3server\\main\\templates\\main\\main.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-12-17T15:16:56.884Z"
+              "WhenOpened": "2025-12-25T12:17:35.691Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
+              "Title": "second.html",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\second.html",
+              "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\second.html",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\second.html",
+              "RelativeToolTip": "lab3server\\main\\templates\\main\\second.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-18T21:11:44.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "student_detail.html",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\templates\\main_ui\\student_detail.html",
+              "RelativeDocumentMoniker": "lab3server\\main_ui\\templates\\main_ui\\student_detail.html",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\templates\\main_ui\\student_detail.html",
+              "RelativeToolTip": "lab3server\\main_ui\\templates\\main_ui\\student_detail.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-25T13:14:57.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "tests.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\tests.py",
+              "RelativeDocumentMoniker": "lab3server\\main\\tests.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\tests.py",
+              "RelativeToolTip": "lab3server\\main\\tests.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-25T19:12:33.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "urls.py",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\urls.py",
+              "RelativeDocumentMoniker": "lab3server\\main_ui\\urls.py",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main_ui\\urls.py",
+              "RelativeToolTip": "lab3server\\main_ui\\urls.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-25T12:56:05.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "thread.html",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\thread.html",
+              "RelativeDocumentMoniker": "lab3server\\main\\templates\\main\\thread.html",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\templates\\main\\thread.html",
+              "RelativeToolTip": "lab3server\\main\\templates\\main\\thread.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-27T15:47:24.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "forms.py",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\forms.py",
               "RelativeDocumentMoniker": "lab3server\\main\\forms.py",
@@ -155,25 +315,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 19,
               "Title": "settings.py",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\lab3server\\settings.py",
               "RelativeDocumentMoniker": "lab3server\\lab3server\\settings.py",
               "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\lab3server\\settings.py",
               "RelativeToolTip": "lab3server\\lab3server\\settings.py",
-              "ViewState": "AgIAAHUAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGEAAAAeAAAAAAAAAA==",
               "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
               "WhenOpened": "2025-11-27T20:07:16.52Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 18,
               "Title": "serializer.py",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\serializer.py",
               "RelativeDocumentMoniker": "lab3server\\main\\serializer.py",
               "ToolTip": "C:\\Users\\Acer\\source\\repos\\lab3server\\lab3server\\main\\serializer.py",
               "RelativeToolTip": "lab3server\\main\\serializer.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAADAAAAAAAAAA==",
               "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMuSURBVDhPrVTPTxNREP627e7SQm0F2mKLUEVICP5IMBqUhB6NJ4/GGGPwoIf\u002BCR7VxBBPhnAxAeVC4kEuJB6Qi0Y8oCGKpoKQUpEWAhX6c7vb3X1Ol5UauzEc/JLJm31v3pdv5u0M/isYY5zpGohEIs8GBgZu8Dxv7tQik8mwbDb7YGpq6lEqlcqa2/twmOs\u002BBgcHEQgEzK9azMzMsHg8fsdut7Pp6enHKysrafPIQA1hBRRkelUQAcLhMEi9jTLxdnZ23pZl2elwOIYWFxe3zTBrwmAwaHpVcFy1OoIg8P39/c1Efo3KJquq\u002BpBEFCpnNiPiL9CFGvtd14rSyclJDA8P22dnZ1tcLlevKIp\u002B45BgqXBpacn0qqDUQGniXN9F9J6/AIeNg1TIyaOjo9/NEAOWhN3d3aZXRV5W8Sq2jY2sBElSwFNuR9x2x5HWtkabrZrogRXKDUEsb\u002BSxmSlg7tsG1LICX4PAX\u002Blpbff7/Q1mmHUNK6/5t2WKKt4uphBbS0NXy2QasvkiV1RtTrfb7TKvWhNWoGkaNHD4ulXGxNwmPibSOH3Ui95wI5rqeahESq8Ln7dwavLpjXe69HlB1/U2y5RXV1eNdb3E48VCDuvpHF1WoJWJhEyjdHWNVNKvJHBbgDQPlOZ74Ls7ZKmwq6vLsCKrw\u002BZu3lCjl1UquA6P0wGPi4eX7EzYhdNB6j5NoiL/AJS1S5YKY7GYsa6tS5BlUkOptTU6EI1IcNp3aQboNAh0eIUdhJybgFrcI9V2Pf9U2B4KQKCIisLbEQFnWz6gx7eMk/4VnGyOobU\u002BDk79SQF5IqNG4YM7loSKohjWfljE8WYn3KIdvkM6OKYBukIEMq2kkj7BiIJRF9Wd0iCEnlimnEwmjVUkuxU5jgzdD3jooUpEppWosT1kTlJE/S127UA89gV1J76Nj48PWRJ2dHSY3h4qg0HUkwz5AmcQajRc6vtIGRHam9aev1y/9/r1xNuRkZFiDeHY2Nj\u002BIPgTN69fThwVQ2Eon4iQHiD3HqzhPNOcvek3b\u002B7HK2Rm6MFAY\u002BoQ08uPWCmRYvl5ncnJBO29JLsajUbDe1HAL6CnYE1YMsFsAAAAAElFTkSuQmCC",
               "WhenOpened": "2025-11-27T20:33:11.262Z"
             }

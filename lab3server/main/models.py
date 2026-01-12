@@ -5,21 +5,24 @@ from django.db import models
 
 class Class(models.Model):
     id = models.AutoField(primary_key = True)
-    name = models.CharField(max_length = 20)
-    number_of_students = models.IntegerField(null = True)
-    average_mark = models.IntegerField(null=True)
+    name = models.CharField(max_length = 20,unique=True)
+    number_of_students = models.IntegerField(default=0)
+    average_mark = models.IntegerField(default=0)
+
+    def __str__(self):
+        return self.name
 
 class Student(models.Model):
     id = models.AutoField(primary_key = True)
-    name = models.CharField(max_length = 100)
-    surname = models.CharField(max_length = 100)
+    name = models.CharField(max_length = 20)
+    surname = models.CharField(max_length = 20)
     class_id = models.ForeignKey(Class,on_delete=models.SET_NULL,null = True)
-    phone = models.CharField(max_length = 20,null = True)
+    phone = models.CharField(max_length = 10,null = True)
     email= models.CharField(max_length=100)
    
 class Lesson(models.Model):
     id = models.AutoField(primary_key = True)
-    name = models.CharField(max_length = 100)
+    name = models.CharField(max_length = 20)
     credits = models.IntegerField()
     term = models.IntegerField()
 
@@ -27,6 +30,7 @@ class Lesson_time(models.Model):
     id = models.AutoField(primary_key = True)
     start_time = models.TimeField()
     end_time = models.TimeField()
+    para = models.IntegerField()
 
 class Room(models.Model):
     id = models.AutoField(primary_key = True)
@@ -35,8 +39,8 @@ class Room(models.Model):
 
 class Teacher(models.Model):
     id = models.AutoField(primary_key = True)
-    first_name = models.CharField(max_length = 100)
-    last_name = models.CharField(max_length = 100)
+    first_name = models.CharField(max_length = 20)
+    last_name = models.CharField(max_length = 20)
     class_id = models.ForeignKey(Class,on_delete=models.CASCADE)
     phone = models.CharField(max_length = 20,null = True)
     email= models.CharField(max_length=100)
@@ -44,7 +48,7 @@ class Teacher(models.Model):
 
 class Shedule(models.Model):
     id = models.AutoField(primary_key = True)
-    day = models.CharField(max_length = 20)
+    day = models.CharField(max_length = 3)
     lesson_id = models.ForeignKey(Lesson,on_delete=models.CASCADE)
     class_id = models.ForeignKey(Class,on_delete=models.CASCADE)
     teacher_id = models.ForeignKey(Teacher,on_delete=models.CASCADE)

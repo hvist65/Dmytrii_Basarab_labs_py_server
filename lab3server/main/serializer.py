@@ -39,3 +39,7 @@ class SheduleSerializer(serializers.ModelSerializer):
     class Meta:
         model = Shedule
         fields = '__all__'
+
+
+
+   

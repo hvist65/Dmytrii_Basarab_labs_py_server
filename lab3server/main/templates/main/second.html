@@ -14,10 +14,16 @@
     {{chart|safe}}
 
     {% endblock content %}
-<form action="{% url 'second' %}" method="get">
-    {{ form.as_p }}
-    <input type="submit" value="Submit">
-</form>
+    <form action="second">
+
+        <select id="s" name="day">
+            <option value="">chose day</option>
+            {%for s in shedule%}
+            <option value="{{s.day}}">{{s.day}}</option>
+            {%endfor%}
+        </select><br><br>
+        <input type="submit">
+    </form>
 
 </body>
 </html>

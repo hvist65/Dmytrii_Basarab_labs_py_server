@@ -8,12 +8,13 @@
 
     <ul>
         {% for student in students %}
-        <li>{{ student.name }} {{ student.surname }} {{student.class_id_id}} <a href="{% url 'student_detail' student.id %}">detail</a> </li>
+        <li>{{ student.name }} {{ student.surname }} {{student.class_id.name}} <button><a href="{% url 'student_detail' student.id %}">More</a></button> </li>
         {% empty %}
         <li>No students found.</li>
         {% endfor %}
     </ul>
-    <a href="/main_ui/students/create">create</a>
+    <button><a href="/main_ui/students/create">Create</a></button>
+    
     
 
 </body>

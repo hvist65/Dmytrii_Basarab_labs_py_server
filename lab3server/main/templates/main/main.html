@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>menu</title>
+
+</head>
+<body>
+
+    <h1>Main menu</h1>
+    <p>acess to id-specified urls through adding it</p>
+
+    {% for url_name in urls %}
+
+    <p><a href="{% url url_name %}">{{ url_name }}</a></p>
+
+    {% endfor %}
+
+
+
+</body>
+</html>

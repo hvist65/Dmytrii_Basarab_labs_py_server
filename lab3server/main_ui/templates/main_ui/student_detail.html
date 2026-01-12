@@ -6,9 +6,11 @@
 <body>
     <h1>Students detail</h1>
 
-    <p>{{ student.name }} {{ student.surname }} {{student.class_id_id}} {{student.phone}} </p>
+    <p>{{ student.name }} {{ student.surname }}   {{student.class_id.name}}   {{student.phone}}   {{student.email}}   {{student.class_id.average_mark}} </p>
+    <button><a href="{% url 'student_update' student.id %}">Update</a></button>
+    <button><a href="{% url 'student_delete' student.id %}">Delete</a></a></button>
+    <button><a href="{% url 'student_list' %}">Back to list</a></a></button>
 
-    <a href="{% url 'student_delete' student.id %}">Delete</a> 
 
 </body>
 </html>

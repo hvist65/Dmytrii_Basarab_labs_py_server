@@ -93,7 +93,7 @@ WSGI_APPLICATION = 'lab3server.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'shedule',
+        'NAME': 'shedulenew',
         'USER': 'root',
         'PASSWORD': 'bsm532tmp',
         'HOST': 'localhost',

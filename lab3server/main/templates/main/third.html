@@ -35,7 +35,7 @@
             <tr>
                 <td>{{row.term}}</td>
                 <td>{{row.max}}</td>
-                <td>{{row.mean}}</td>
+                <td>{{row.avg}}</td>
                 <td>{{row.min}}</td>
             </tr>
             {% endfor %}
@@ -51,9 +51,14 @@
     {% endblock content %}
 
 <form action="{% url 'third' %}" method="get">
-    {{ form.as_p }}
+    <select id="s" name="func">
+        <option value="min">min</option>
+        <option value="avg">avg</option>
+        <option value="max">max</option>
+    </select><br><br>
     <input type="submit" value="Submit">
 </form>
+
 
 </body>
 </html>

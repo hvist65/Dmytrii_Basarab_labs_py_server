@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Plotly</title>
+
+</head>
+<body>
+
+    <h1>Plotly</h1>
+    {% block content %}
+
+    {% for fig in chart %}
+    {{ fig|safe }}
+    {%if forloop.counter0 == 1 %}
+    <form action="{% url 'plotly' %}" method="get">
+        <select id="c" name="class_name">
+            <option value="">chose class</option>
+            {%for c in class%}
+            <option value="{{c.id}}">{{c.name}}</option>
+            {%endfor%}
+        </select><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    {%endif%}
+    {%if forloop.counter0 == 2 %}
+    <table>
+        <thead>
+            <tr>
+                <th>term</th>
+                <th>max</th>
+                <th>mean</th>
+                <th>min</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% if data %}
+            {% for row in data %}
+            <tr>
+                <td>{{row.term}}</td>
+                <td>{{row.max}}</td>
+                <td>{{row.avg}}</td>
+                <td>{{row.min}}</td>
+            </tr>
+            {% endfor %}
+            {% endif %}
+        </tbody>
+    </table>
+    <form action="{% url 'plotly' %}" method="get">
+        <select id="s" name="func">
+            <option value="">choose func</option>
+            <option value="min">min</option>
+            <option value="avg">avg</option>
+            <option value="max">max</option>
+        </select><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    {%endif%}
+
+    {%if forloop.counter0 == 3 %}
+    <form action="{% url 'plotly' %}" method="get">
+        <label>min rooms(step 5)</label>
+        <input type="range" id="f" name="min_room" min="0" step="5" value="0">
+        <input type="submit" value="Submit">
+    </form>
+    {%endif%}
+    {%if forloop.counter0 == 4%}
+    <form action="{% url 'plotly' %}" method="get">
+        <label>choose floors</label>
+        {%for f in floors%}
+        <input type="checkbox" id="f" name="floor" value="{{f.floor}}">
+        {% endfor %}
+        <input type="submit" value="Submit">
+    </form>
+    {%endif%}
+    {%endfor%}
+    {% endblock content %}
+
+</body>
+</html>

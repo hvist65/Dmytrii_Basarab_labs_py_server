@@ -1,6 +1,7 @@
 import requests
 from requests.auth import HTTPBasicAuth
 
+
 class NetworkHelper:
         def __init__(self, base_url, username=None, password=None):
             self.base_url = base_url.rstrip("/") + "/"
@@ -16,6 +17,14 @@ class NetworkHelper:
             response = requests.delete(url,auth = self.auth)
             return response.status_code
 
-#api = NetworkHelper(base_url="http://127.0.0.1:8001/", username = "admin", password = "12345")
+#api = NetworkHelper(base_url="localhost", username = "admin", password = "admin")
 
-#print(api.delete("couriers",1))
+#print(api.delete("couriers",1)
+
+#response = requests.get(
+#    "http://localhost:80/jsonapi/",
+#    auth=HTTPBasicAuth("admin", "admin"),
+#    verify=False  
+#)
+#print(response.status_code, response.json())
+

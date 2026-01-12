@@ -16,7 +16,6 @@ class StudentRepository():
     def update_by_id(self,id,data):
         try:
             student = Student.objects.get(pk=id)
-            #c = Class.objects.get(pk=data.class_id)
 
             student.name = data.get("name")
             student.surname = data.get("surname")
@@ -31,14 +30,10 @@ class StudentRepository():
             return False
         
 
-    def add(self,name,surname,class_id,phone,email):
-        #try:
-            #c = Class.objects.get(id = class_id)
-        entity = Student(name=name,surname=surname,class_id=class_id,phone=phone,email=email)
-        entity.save()
+    def add(self,**kwargs):
+        Student.objects.create(**kwargs)
         return True
-        #except Class.DoesNotExist:
-            #return False
+
 
     def delete_by_id(self,id):
         try:
@@ -68,7 +63,6 @@ class ClassRepository:
     def update_by_id(self,id,data):
         try:
             klass = Class.objects.get(pk=id)
-            #c = Class.objects.get(pk=data.class_id)
 
             klass.name = data.get("name")
             klass.number_of_students = data.get("number_of_students")
@@ -79,9 +73,8 @@ class ClassRepository:
             return False
 
 
-    def add(self,name, number_of_students, average_mark):
-        entity = Class(name = name,number_of_students=number_of_students, average_mark=average_mark)
-        entity.save()
+    def add(self,**kwargs):
+        Class.objects.create(**kwargs)
         return True
 
     def delete_by_id(self,id):
@@ -114,11 +107,10 @@ class LessonRepository:
     def update_by_id(self,id,data):
         try:
             lesson = Lesson.objects.get(pk=id)
-            #c = Class.objects.get(pk=data.class_id)
 
             lesson.name = data.get("name")
-            lesson.surname = data.get("credits")
-            lesson.surname = data.get("term")
+            lesson.credits = data.get("credits")
+            lesson.term = data.get("term")
             lesson.save()
             return True
         except Lesson.DoesNotExist:
@@ -127,13 +119,9 @@ class LessonRepository:
         
 
     def add(self,**kwargs):
-        #try:
-            #c = Class.objects.get(id = class_id)
-        entity = Lesson.objects.create(**kwargs)
-        entity.save()
+        Lesson.objects.create(**kwargs)
         return True
-        #except Class.DoesNotExist:
-            #return False
+
 
     def delete_by_id(self,id):
         try:
@@ -172,9 +160,8 @@ class LessonTimeRepository:
         except Lesson_time.DoesNotExist:
             return False
 
-    def add(self, **kwargs):
-        entity = Lesson_time.objects.create(**kwargs)
-        entity.save()
+    def add(self,**kwargs):
+        Lesson_time.objects.create(**kwargs)
         return True
 
     def delete_by_id(self, id):
@@ -213,9 +200,8 @@ class RoomRepository:
         except Room.DoesNotExist:
             return False
 
-    def add(self, **kwargs):
-        entity = Room.objects.create(**kwargs)
-        entity.save()
+    def add(self,**kwargs):
+        Room.objects.create(**kwargs)
         return True
 
     def delete_by_id(self, id):
@@ -269,9 +255,8 @@ class TeacherRepository:
         except (Teacher.DoesNotExist, Class.DoesNotExist, Room.DoesNotExist):
             return False
 
-    def add(self, **kwargs):
-        entity = Teacher.objects.create(**kwargs)
-        entity.save()
+    def add(self,**kwargs):
+        Teacher.objects.create(**kwargs)
         return True
 
     def delete_by_id(self, id):
@@ -309,19 +294,19 @@ class SheduleRepository:
             s.day = data.get("day")
 
             if data.get("lesson_id"):
-                s.lesson_id = Lesson.objects.get(pk=data.get("lesson_id"))
+                s.lesson_id = data.get("lesson_id")
 
             if data.get("class_id"):
-                s.class_id = Class.objects.get(pk=data.get("class_id"))
+                s.class_id = data.get("class_id")
 
             if data.get("teacher_id"):
-                s.teacher_id = Teacher.objects.get(pk=data.get("teacher_id"))
+                s.teacher_id = data.get("teacher_id")
 
             if data.get("room_id"):
-                s.room_id = Room.objects.get(pk=data.get("room_id"))
+                s.room_id = data.get("room_id")
 
             if data.get("time_id"):
-                s.time_id = Lesson_time.objects.get(pk=data.get("time_id"))
+                s.time_id = data.get("time_id")
 
             s.save()
             return True

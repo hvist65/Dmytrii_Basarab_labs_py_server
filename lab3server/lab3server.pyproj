@@ -135,9 +135,11 @@
     <Content Include="app\static\app\scripts\bootstrap.js" />
     <Content Include="app\static\app\scripts\bootstrap.min.js" />
     <Content Include="main\templates\main\bokeh_dash.html" />
-    <Content Include="main\templates\main\four_six.html" />
+    <Content Include="main\templates\main\plotly.html" />
     <Content Include="main\templates\main\first.html" />
+    <Content Include="main\templates\main\main.html" />
     <Content Include="main\templates\main\second.html" />
+    <Content Include="main\templates\main\thread.html" />
     <Content Include="v1\templates\v1\index.html" />
     <None Include="app\static\app\scripts\jquery-1.10.2.intellisense.js" />
     <Content Include="app\static\app\scripts\jquery-1.10.2.js" />
@@ -166,9 +168,6 @@
     <Content Include="app\__pycache__\views.cpython-39.pyc" />
     <Content Include="app\__pycache__\__init__.cpython-313.pyc" />
     <Content Include="app\__pycache__\__init__.cpython-39.pyc" />
-    <Content Include="main\classes.json" />
-    <Content Include="main\lesson.json" />
-    <Content Include="main\students.json" />
     <Content Include="main\templates\main\index.html" />
     <Content Include="main\templates\main\third.html" />
     <Content Include="main_ui\templates\main_ui\external_courier_list.html" />
